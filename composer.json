@@ -1,0 +1,25 @@
+{
+    "name": "marcinmatras/agnostic-php-error-handler",
+    "description": "Agnostic PHP error handler",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "AgnosticErrorHandler\\": "src/"
+        }
+    },
+    "require-dev": {
+        "rector/rector": "^1 || ^2",
+        "enlightn/security-checker": "^2.0",
+        "larapack/dd": "^1.1",
+        "friendsofphp/php-cs-fixer": "^3.85",
+        "phpstan/phpstan": "^2.1",
+        "phpro/grumphp": "^2.14"
+    },
+    "config": {
+        "allow-plugins": {
+            "phpro/grumphp": true
+        }
+    }
+}
