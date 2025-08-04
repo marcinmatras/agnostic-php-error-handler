@@ -1,0 +1,11 @@
+parameters:
+    level: 8
+    paths:
+        - config
+        - src
+        - view
+    excludePaths:
+        - vendor/*
+    bootstrapFiles:
+        - .phpstan/constants.php
+    reportUnmatchedIgnoredErrors: false

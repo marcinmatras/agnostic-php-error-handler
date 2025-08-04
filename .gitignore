@@ -897,3 +897,5 @@ demos/
 extras/documentation
 
 # End of https://www.toptal.com/developers/gitignore/api/vue,node,sass,linux,vuejs,macos,dotenv,windows,composer,netbeans,zendframework,visualstudiocode,phpstorm,phpstorm+iml,phpstorm+all,webstorm,webstorm+all,webstorm+iml,jetbrains,jetbrains+all,jetbrains+iml
+
+.php-cs-fixer.cache

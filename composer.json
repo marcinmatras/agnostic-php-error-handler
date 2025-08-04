@@ -2,7 +2,8 @@
     "name": "marcinmatras/agnostic-php-error-handler",
     "description": "Agnostic PHP error handler",
     "require": {
-        "php": ">=8.2"
+        "php": ">=8.2",
+        "phpmailer/phpmailer": "^6.10"
     },
     "autoload": {
         "psr-4": {
@@ -21,5 +22,29 @@
         "allow-plugins": {
             "phpro/grumphp": true
         }
+    },
+    "scripts": {
+        "php-cs-fix": "@php vendor/bin/php-cs-fixer fix",
+        "lint-php-cs": "@php vendor/bin/php-cs-fixer fix --verbose --diff --dry-run",
+        "phpstan": "@php vendor/bin/phpstan --memory-limit=1G analyse -c phpstan.neon",
+        "rector": [
+            "@php vendor/bin/rector process"
+        ],
+        "fix": [
+            "@php-cs-fix"
+        ],
+        "lint": [
+            "@lint-php-cs"
+        ],
+        "code-check": [
+            "@fix",
+            "@rector",
+            "@phpstan"
+        ],
+        "code-check-dry": [
+            "@lint",
+            "@rector --dry-run",
+            "@phpstan"
+        ]
     }
 }
